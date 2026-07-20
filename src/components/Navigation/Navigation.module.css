@@ -1,0 +1,36 @@
+.navigation {
+  display: flex;
+  gap: 28px;
+  padding: 20px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+}
+
+.navigation a {
+  position: relative;
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 200ms ease, transform 200ms ease;
+}
+
+.navigation a:hover {
+  color: #e11d48;
+  transform: translateY(-1px);
+}
+
+.navigation a[aria-current="page"] {
+  color: #e11d48;
+}
+
+.navigation a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  height: 3px;
+  border-radius: 3px;
+  background-color: #e11d48;
+}

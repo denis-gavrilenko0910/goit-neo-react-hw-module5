@@ -1,0 +1,30 @@
+.page {
+  display: flex;
+  min-height: calc(100vh - 64px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.page h1 {
+  margin: 0 0 20px;
+  color: #111827;
+  font-size: 48px;
+}
+
+.page a {
+  padding: 12px 22px;
+  border-radius: 10px;
+  background-color: #e11d48;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.page a:hover {
+  background-color: #be123c;
+  transform: translateY(-2px);
+}

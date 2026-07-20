@@ -1,0 +1,11 @@
+.page {
+  width: min(100% - 40px, 1100px);
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.page h1 {
+  margin: 0 0 24px;
+  color: #111827;
+  font-size: 32px;
+}
